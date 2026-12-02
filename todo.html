@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>TODO | TODOアプリ</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <span id="user-email"></span>
+        <button class="secondary" id="signout">サインアウト</button>
+      </div>
+
+      <h1>TODOリスト</h1>
+
+      <form class="add-row" id="add-form">
+        <input type="text" id="new-title" placeholder="新しいTODOを入力" required />
+        <button type="submit">追加</button>
+      </form>
+
+      <div class="filters">
+        <button data-filter="all" class="active">全て</button>
+        <button data-filter="active">未完了</button>
+        <button data-filter="done">完了</button>
+      </div>
+
+      <ul id="list"></ul>
+    </div>
+    <script type="module" src="/src/todo.js"></script>
+  </body>
+</html>

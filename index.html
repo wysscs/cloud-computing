@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>サインイン | TODOアプリ</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>サインイン</h1>
+      <form id="form">
+        <input type="email" id="email" placeholder="メールアドレス" required autocomplete="email" />
+        <input type="password" id="password" placeholder="パスワード（6文字以上）" required autocomplete="current-password" />
+        <p class="error" id="error"></p>
+        <button type="submit">サインイン</button>
+        <button type="button" class="secondary" id="signup">サインアップ</button>
+      </form>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
